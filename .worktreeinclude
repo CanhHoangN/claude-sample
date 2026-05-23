@@ -1,0 +1,7 @@
+# Local environment files — copied into every worktree Claude creates
+.env
+.env.local
+.env.development
+
+# API credentials và secrets
+config/secrets.json
